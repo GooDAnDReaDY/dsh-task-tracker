@@ -7,6 +7,16 @@ Built-in todo inbox and task manager for DeepSeek Harness.
 - **Agent integration:** a "Start chat with agent" action that puts the task context into the composer, plus the tools `todo_add`, `todo_list`, and `todo_done`.
 - **REST API:** `/dsh-task-tracker/api/tasks[...]`, registered through `ctx.webServer.register`.
 
+<table align="center">
+  <tr>
+    <td align="center">
+      ⭐ <strong>If you like this plugin, please star it on GitHub</strong> — it shows me that the plugin is useful to you and motivates me to keep developing it.
+      <br><br>
+      🐛 <strong>If you find a bug or would like to request a feature</strong>, open a GitHub issue in any language — I will review your proposal and implement useful suggestions in a future plugin version.
+    </td>
+  </tr>
+</table>
+
 ## What you can do
 
 1. **Folder shelf.** Folders sit in a fixed strip at the bottom. Each folder has an icon, long names wrap, and a task row can be dropped onto a folder.

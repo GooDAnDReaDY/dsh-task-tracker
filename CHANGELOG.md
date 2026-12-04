@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.2.16] - 2026-12-04
+
+### Added
+- Added GitHub Star + Issue CTA banner in `README.md`, `README.ru.md`, and `README.zh.md` (#95).
+- Added `⭐ Star on GitHub` (`starRepo`) footer CTA link in `PluginCard` (`lib/client.js`) with EN/ZH dictionaries and `docs/design/DESIGN.md` updates (#97).
+
+## 0.2.15
+
+### Changed
+- Agent tool descriptions, parameter docs and tool replies are in English; the internal project name is gone from the tree (#92).
+- `locale-source` test now enforces the family rule: host strings are English, no bundled Cyrillic; Russian UI stays with `dsh-russian-lang` (#92).
+
+### Removed
+- Dead `isAllowedRequest` wrapper in `lib/routes.js`; `checkRequestAuthorization` is the single canonical entry (#93).
+
+## [0.2.14] - 2026-11-15
+
+### Changed
+- **Navigation Panel Integration**: moved Tasks entry from the top new session bar (`.hHd-Xa_newSessionRow`) into the standard left navigation panel list (`<nav class="hHd-Xa_panelList">`) via slot `sidebar.panellist` with order 25 and `TaskPanelIcon`, matching sibling items («Плагины», «Задачи автоматизации») (#82).
+- **Central Main View Slot**: Tasks view is now mounted into the central content area via slot `main` (`key: "dsh-task-tracker"`), allowing seamless switching between tasks and chat sessions without state loss (#82).
+
+### Fixed
+- **Cordis Context Injection**: layout service synchronization resolved asynchronously with `ctx.inject([ layout], ...)` and safe property fallbacks, preventing undeclared service proxy exceptions (#82).
+
 ## [0.2.13] - 2026-11-14
 
 ### Changed

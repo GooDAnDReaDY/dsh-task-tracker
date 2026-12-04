@@ -7,6 +7,16 @@ DeepSeek Harness 内置的待办收件箱和任务管理器。
 - **代理：** 「与代理开始对话」会把任务上下文放进输入框。工具为 `todo_add`、`todo_list`、`todo_done`。
 - **REST API：** `/dsh-task-tracker/api/tasks[...]`，通过 `ctx.webServer.register` 注册。
 
+<table align="center">
+  <tr>
+    <td align="center">
+      ⭐ <strong>如果您喜欢这个插件，请在 GitHub 上为它点亮 Star</strong> — 这能让我知道插件对您有用，并鼓励我继续开发和维护它。
+      <br><br>
+      🐛 <strong>如果您发现 Bug 或希望增加功能</strong>，请使用任意语言在 GitHub 上提交 Issue — 我会评估您的建议，并在后续版本中实现有价值的改进。
+    </td>
+  </tr>
+</table>
+
 ## 能做什么
 
 1. **文件夹条。** 文件夹固定在底部，可以改图标；把任务行拖到文件夹上即可归类。
