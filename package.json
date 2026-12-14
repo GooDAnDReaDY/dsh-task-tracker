@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-task-tracker",
-  "version": "0.2.16",
+  "version": "0.2.18",
   "description": "Автономный встроенный Todo-инбокс для Ди: локальное JSON-хранилище tasks.json, тулы todo_add / todo_list / todo_done, REST API webServer и полноэкранный интерфейс TasksScreen.",
   "type": "module",
   "main": "lib/index.js",
@@ -37,7 +37,7 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
     "@deepseek-ai/schemastery": "^3.18.1",
-    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
@@ -56,5 +56,8 @@
   "devDependencies": {
     "eslint": "^10.4.0",
     "globals": "^16.0.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   }
 }
