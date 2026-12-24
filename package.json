@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-task-tracker",
-  "version": "0.2.19",
+  "version": "0.2.20",
   "description": "Автономный встроенный Todo-инбокс для Ди: локальное JSON-хранилище tasks.json, тулы todo_add / todo_list / todo_done, REST API webServer и полноэкранный интерфейс TasksScreen.",
   "type": "module",
   "main": "lib/index.js",
@@ -16,7 +16,9 @@
     "README.zh.md",
     "CHANGELOG.md",
     "cordis.patch.yml",
-    "lib"
+    "lib",
+    "LICENSE",
+    "SECURITY.md"
   ],
   "dsh": {
     "bundle": {
@@ -43,11 +45,12 @@
     "test": "node --test test/*.test.mjs",
     "lint": "eslint lib scripts",
     "pack:check": "node scripts/pack-check.mjs",
-    "check": "npm run lint && npm test && npm run pack:check"
+    "check": "npm run lint && npm test && npm run pack:check",
+    "check:self": "node scripts/dsh-plugin-check.mjs --root ."
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GooDAnDReaDY/dsh-task-tracker.git"
+    "url": "https://github.com/GooDAnDReaDY/dsh-task-tracker.git"
   },
   "homepage": "https://github.com/GooDAnDReaDY/dsh-task-tracker#readme",
   "bugs": {
@@ -58,6 +61,7 @@
     "globals": "^16.0.0"
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+    "node": ">=22"
   }
 }
