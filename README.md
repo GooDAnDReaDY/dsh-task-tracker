@@ -77,3 +77,7 @@ The client ships the canonical English catalog for `dsh-task-tracker`. Russian U
 ## License
 
 MIT
+
+## Requirements
+
+- DeepSeek Harness (`dsh`), `engines.dsh`: `>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`.
